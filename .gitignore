@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.db
+*.sqlite3
+.pytest_cache/
+.idea/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+data/
+
+# GRID hackathon data is proprietary; never commit source feeds or extracts.
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb

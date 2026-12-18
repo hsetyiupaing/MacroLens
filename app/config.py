@@ -1,0 +1,1 @@
+"""Central home for application settings as they are introduced."""
